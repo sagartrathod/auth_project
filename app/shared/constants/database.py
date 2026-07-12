@@ -1,0 +1,17 @@
+"""
+Database constants.
+"""
+
+DEFAULT_PAGE_SIZE = 10
+
+MAX_PAGE_SIZE = 100
+
+DEFAULT_LIMIT = 20
+
+DEFAULT_OFFSET = 0
+
+DEFAULT_SCHEMA = "public"
+
+DEFAULT_SORT_ORDER = "ASC"
+
+DESC_SORT_ORDER = "DESC"
