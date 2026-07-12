@@ -310,7 +310,7 @@ OTP_EXPIRY_MINUTES=10
 Clone repository
 
 ```bash
-git clone https://github.com/yourusername/auth-project.git
+git clone https://github.com/sagartrathod/auth_project.git
 ```
 
 Create virtual environment
@@ -467,7 +467,7 @@ Time : 140ms
 Backend Engineer | AI Engineer | Cloud & DevOps Engineer
 
 GitHub:
-https://github.com/sagar-rathod-tech53
+https://github.com/sagartrathod
 
 LinkedIn:
 https://linkedin.com/in/sagar-rathod
